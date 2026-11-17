@@ -40,8 +40,7 @@
  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Jacket dry cleaned"},"priceSpecification":{"@type":"PriceSpecification","price":"8.95","priceCurrency":"GBP","minPrice":"8.95"}},
  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Dress dry cleaned"},"priceSpecification":{"@type":"PriceSpecification","price":"9.95","priceCurrency":"GBP","minPrice":"9.95"}},
  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Five shirts washed and pressed"},"priceSpecification":{"@type":"PriceSpecification","price":"10.00","priceCurrency":"GBP","minPrice":"10.00"}},
- {"@type":"Offer","itemOffered":{"@type":"Service","name":"Two-piece suit dry cleaned"},"priceSpecification":{"@type":"PriceSpecification","price":"16.95","priceCurrency":"GBP","minPrice":"16.95"}},
- {"@type":"Offer","itemOffered":{"@type":"Service","name":"Duvet cleaned, any size"},"price":"10.00","priceCurrency":"GBP","validThrough":"2026-11-14"}]},
+ {"@type":"Offer","itemOffered":{"@type":"Service","name":"Two-piece suit dry cleaned"},"priceSpecification":{"@type":"PriceSpecification","price":"16.95","priceCurrency":"GBP","minPrice":"16.95"}}]},
 "makesOffer":[
  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Dry cleaning","serviceType":"Dry cleaning","areaServed":"Halstead"}},
  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Laundry and ironing","serviceType":"Laundry service","areaServed":"Halstead"}},
@@ -1018,23 +1017,15 @@ footer a{color:#fff}
         <li><a href="#wedding">Weddings</a></li>
         <li><a href="#prices">Prices</a></li>
         <li><a href="#reviews">Reviews</a></li>
-        <li class="keep"><a href="#offers" class="sticker" aria-label="Current offer: any duvet cleaned for £10"><span class="s-top">Offer</span><span class="s-main">Duvets £10</span></a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#find-us">Find us</a></li>
       </ul>
     </nav>
-    <div class="right"><a href="#offers" class="sticker sticker-mobile" aria-label="Current offer: any duvet cleaned for £10"><span class="s-top">Offer</span><span class="s-main">Duvets £10</span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+    <div class="right"><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </div>
 </header>
 
 
-<div class="promo">
-  <div class="wrap">
-    <span><b>Offer:</b> any duvet, any size, cleaned for £10 until 14 November</span>
-    <a href="#offers">Find out more</a>
-  </div>
-</div>
 
 <section class="hero" id="top">
   <div class="img"><span class="slot" data-photo="hero.jpg" data-hero="1"></span><svg class="tex" viewBox="0 0 960 480" preserveAspectRatio="xMidYMid slice"><use href="#i-garments" x="0" y="0" width="480" height="240"/><use href="#i-garments" x="480" y="0" width="480" height="240"/><use href="#i-garments" x="0" y="240" width="480" height="240"/><use href="#i-garments" x="480" y="240" width="480" height="240"/></svg></div>
@@ -1279,6 +1270,7 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- Offers section parked (duvet offer ended 14 Nov 2026). Reinstate with the next offer, plus the nav sticker and promo bar.
 <section class="offers" id="offers">
   <div class="wrap">
     <h2>Special offer</h2>
@@ -1296,6 +1288,7 @@ footer a{color:#fff}
     </div>
   </div>
 </section>
+-->
 
 <section class="about" id="about">
   <div class="wrap">
@@ -1478,7 +1471,7 @@ footer a{color:#fff}
   // sections seen
   if('IntersectionObserver' in window){
     var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen[e.target.id]){seen[e.target.id]=1;ev('section_view',{section:e.target.id})}})},{threshold:.4});
-    ['dry-cleaning','laundry','alterations','shoes','wedding','reviews','offers','about','find-us'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+    ['dry-cleaning','laundry','alterations','shoes','wedding','reviews','about','find-us'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
   }
   // scroll depth
   var marks={25:0,50:0,75:0,100:0};
