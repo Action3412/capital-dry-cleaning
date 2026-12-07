@@ -1,2 +1,15 @@
 [build]
   publish = "."
+
+# capitaldrycleaning.com is a domain alias; send it to the main .co.uk address
+[[redirects]]
+  from = "https://capitaldrycleaning.com/*"
+  to = "https://capitaldrycleaning.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.capitaldrycleaning.com/*"
+  to = "https://capitaldrycleaning.co.uk/:splat"
+  status = 301
+  force = true
