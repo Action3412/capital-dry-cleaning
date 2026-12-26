@@ -451,13 +451,15 @@ body>footer{background:var(--deep);color:rgba(255,255,255,.7);font-size:14px}
 footer .wrap{padding-block:26px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 footer .credit-row{border-top:1px solid rgba(255,255,255,.1)}
 footer .credit-row .wrap{padding-block:16px;justify-content:center}
-footer .credit{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:rgba(255,255,255,.7);font-size:13.5px;letter-spacing:.01em;padding:6px 14px 6px 6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);transition:background .25s,border-color .25s,transform .25s}
-footer .credit:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.28);transform:translateY(-1px);text-decoration:none}
+footer .credit{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:rgba(255,255,255,.7);font-size:13.5px;letter-spacing:.01em;padding:4px 0;transition:opacity .25s,transform .25s}
+footer .credit:hover{transform:translateY(-1px);text-decoration:none}
+footer .credit:hover b{text-decoration:underline;text-underline-offset:3px}
 footer .credit .ss{width:34px;height:34px;border-radius:9px;background:#16181c;display:grid;place-items:center;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 footer .credit .ss svg{width:13px;height:24px;display:block}
 footer .credit b{font-family:var(--head);font-weight:600;color:#fff;letter-spacing:-.01em}
 footer .credit em{font-style:normal;color:rgba(255,255,255,.55);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-footer .credit span{display:flex;flex-direction:column;line-height:1.2;gap:2px}
+footer .credit>span:last-child{display:flex;flex-direction:column;line-height:1.2;gap:2px}
+footer .credit .sep{color:rgba(255,255,255,.4);margin:0 2px}
 @media (max-width:600px){footer .credit{font-size:13px}}
 
 footer a{color:#fff}
@@ -1407,9 +1409,9 @@ footer a{color:#fff}
   </div>
   <div class="credit-row">
     <div class="wrap">
-      <a class="credit" href="https://simplestepsdesign.co.uk/?ref=capitaldrycleaning" target="_blank" rel="noopener" aria-label="Website designed and built by Simple Steps Design">
+      <a class="credit" href="https://simplestepsdesign.co.uk/?ref=capitaldrycleaning" target="_blank" rel="noopener" aria-label="Website designed and built by Simple Steps, Website Design and Build">
         <span class="ss" aria-hidden="true"><svg viewBox="0 0 150 276"><path d="M136 24 H22 V86 H128 V148 H75" fill="none" stroke="#ececea" stroke-width="26"/><path d="M75 148 H22 V210 H128 V252 H14" fill="none" stroke="#c9ccd3" stroke-width="26"/></svg></span>
-        <span><em>Designed &amp; built by</em><b>Simple Steps Design</b></span>
+        <span><em>Designed &amp; built by</em><b>Simple Steps <span class="sep">·</span> Website Design &amp; Build</b></span>
       </a>
     </div>
   </div>
